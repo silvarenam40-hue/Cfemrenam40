@@ -1,0 +1,3 @@
+streamlit
+pandas
+# Adicione aqui outras dependências usadas no seu projeto
